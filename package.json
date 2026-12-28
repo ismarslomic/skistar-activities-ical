@@ -21,7 +21,7 @@
     "prettier": "npx prettier --check .",
     "prettier:fix": "npx prettier --write .",
     "prepare": "is-ci || husky",
-    "install:dep": "CI=true npm install --omit=dev",
+    "install:dep": "npm ci --omit=dev --ignore-scripts",
     "test:unit": "vitest run",
     "test:unit:coverage": "vitest run --coverage",
     "start": "npm run build && node dist/index.js"
@@ -41,6 +41,7 @@
     "eslint-config-prettier": "^10.2.0",
     "globals": "^17.15.1",
     "husky": "^9.1.7",
+    "is-ci": "^4.1.0",
     "lint-staged": "^17.7.1",
     "nock": "^15.0.7",
     "prettier": "^3.10.3",
@@ -52,7 +53,6 @@
     "@touch4it/ical-timezones": "^1.9.0",
     "axios": "^1.21.1",
     "ical-generator": "^11.1.5",
-    "is-ci": "^4.1.0",
     "luxon": "^3.7.2",
     "morgan": "^1.12.1",
     "winston": "^3.19.0"
