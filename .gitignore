@@ -236,6 +236,6 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
-eslint-results.sarif
+oxlint-results.sarif
 *.iml
 docker-compose.yml

@@ -1,6 +1,5 @@
 node_modules
 .husky
-.eslintignore
 .prettierignore
 coverage
 .gitignore
