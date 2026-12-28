@@ -1,6 +1,6 @@
 {
-  // Using the tsconfig bases for Node24 https://github.com/tsconfig/bases/blob/main/bases/node24.json
-  "extends": "@tsconfig/node24/tsconfig.json",
+  // Using the tsconfig bases for Node26 https://github.com/tsconfig/bases/blob/main/bases/node26.json
+  "extends": "@tsconfig/node26/tsconfig.json",
   "compilerOptions": {
     "preserveConstEnums": true,
     "rootDir": ".",

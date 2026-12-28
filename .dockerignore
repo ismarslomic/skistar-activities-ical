@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+*.log
+*.sarif
+.env*
+.git
+.github
+.husky
+.idea
+__mocks__
+__tests__

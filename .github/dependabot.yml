@@ -9,6 +9,10 @@ updates:
     directory: '/' # Location of package manifests
     schedule:
       interval: 'weekly'
+    ignore:
+      # Type definitions must match the Node LTS version in use
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: 'github-actions'
     # Workflow files stored in the
@@ -17,3 +21,13 @@ updates:
     schedule:
       # Check for updates to GitHub Actions every week
       interval: 'weekly'
+
+  - package-ecosystem: 'docker'
+    # Base images in the Dockerfile
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    ignore:
+      # Only use Node LTS versions. Upgrade to the next LTS major by hand
+      - dependency-name: 'node'
+        update-types: ['version-update:semver-major']
