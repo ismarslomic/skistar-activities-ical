@@ -57,7 +57,7 @@ export class ActivitiesService {
       const summary: string = activity.Heading
       const description: string = activity.Description
       const events: ICalEventData[] = []
-      const imageUrl: string | null = activity.ImageUrl
+      const imageUrl: string | undefined = activity.ImageUrl
 
       activity.Areas.forEach((activityArea: SkistarArea) => {
         const destinationName: string = activityArea.Info.Name

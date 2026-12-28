@@ -20,7 +20,14 @@ const main = async () => {
     const serverInstance = http
       .createServer((req: http.IncomingMessage, res: http.ServerResponse) => {
         morganMiddleware(req, res, function () {
-          calendarService.serveCalendar(res)
+          calendarService.serveCalendar(res).catch((e) => {
+            logger.error('Failed to serve the calendar', e)
+
+            if (!res.headersSent) {
+              res.writeHead(500)
+            }
+            res.end()
+          })
         })
       })
       .listen(port, () => {
@@ -42,4 +49,4 @@ const main = async () => {
   }
 }
 
-main()
+void main()

@@ -5,6 +5,7 @@
     "preserveConstEnums": true,
     "rootDir": ".",
     "strict": false,
+    "strictNullChecks": true,
     "types": ["node", "vitest/globals"],
     "isolatedModules": true
   },

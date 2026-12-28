@@ -1,7 +1,7 @@
 # Skistar activities exposed as iCal calendar
 
 [![CodeQL](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/codeql.yml/badge.svg)](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/codeql.yml)
-[![ESLint](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/eslint.yml/badge.svg)](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/eslint.yml)
+[![Oxlint](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/oxlint.yml/badge.svg)](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/oxlint.yml)
 [![ESLint](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/build.yml/badge.svg)](https://github.com/ismarslomic/skistar-activities-ical/actions/workflows/build.yml)
 [![Unit tests](https://codecov.io/gh/ismarslomic/skistar-activities-ical/branch/main/graph/badge.svg?token=MQPHY294KB)](https://codecov.io/gh/ismarslomic/skistar-activities-ical)
 
@@ -121,7 +121,7 @@ All configuration can be done through environment variables:
 2. Install the dependencies with `npm install`
 3. Compile the _TypeScript_ files with `npm run build`
 
-Note! `pre-commit` hook is configured to run _eslint_, _prettier_ and _build_ before committing the changes to git,
+Note! `pre-commit` hook is configured to run _oxlint_, _prettier_ and _build_ before committing the changes to git,
 see [lint-staged](lint-staged.config.mjs) and [husky pre-commit](.husky/pre-commit) configuration files.
 
 ### Linting and formatting
